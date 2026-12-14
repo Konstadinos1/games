@@ -1,7 +1,7 @@
 {
   "name": "bellepros-piri-rush",
   "version": "1.0.0",
-  "description": "Bellepros Piri Rush — hyper-casual mobile game",
+  "description": "Bellepros Piri Rush \u2014 hyper-casual mobile game",
   "private": true,
   "scripts": {
     "serve": "python3 -m http.server 7890",
@@ -18,13 +18,13 @@
     "test": "node tests/economy.test.js"
   },
   "dependencies": {
-    "@capacitor/android": "^6.0.0",
+    "@capacitor/android": "^6.2.2",
     "@capacitor/app": "^6.0.0",
     "@capacitor/camera": "^6.0.0",
     "@capacitor/core": "^6.0.0",
     "@capacitor/geolocation": "^6.0.0",
     "@capacitor/haptics": "^6.0.0",
-    "@capacitor/ios": "^6.0.0",
+    "@capacitor/ios": "^6.2.2",
     "@capacitor/local-notifications": "^6.0.0",
     "@capacitor/push-notifications": "^6.0.0",
     "@capacitor/share": "^6.0.0",
